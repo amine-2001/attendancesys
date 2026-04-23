@@ -1,0 +1,29 @@
+.logo {
+    height: 32px;
+    margin: 16px;
+    background: rgba(255, 255, 255, 0.3);
+}
+
+nz-header {
+    background: #fff;
+    padding: 0;
+}
+
+nz-content {
+    margin: 0 16px;
+}
+nz-breadcrumb {
+    margin: 16px 0;
+}
+
+/* Style de la zone de contenu interne blanche */
+.inner-content {
+    padding: 24px;
+    background: #fff;
+    min-height: 360px;
+}
+
+/* Alignement du texte dans le footer */
+nz-footer {
+    text-align: center;
+}
